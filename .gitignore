@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Large datasets, caches, scenes, and model weights
+training/cache_cloudsen12_high/
+backend/storage/scenes/
+backend/storage/checkpoints/*.pth
+backend/storage/checkpoints/*.pt
+backend/storage/checkpoints_backup/
+*.npz
+*.tif
+*.tiff
+
+# Logs & OS
+*.log
+.DS_Store

@@ -1,0 +1,152 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.8757,
+    "mIoU": 36.45,
+    "OA_det": 69.11
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.7207,
+    "mIoU": 36.11,
+    "OA_det": 65.7
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.6894,
+    "mIoU": 26.67,
+    "OA_det": 53.0
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.6232,
+    "mIoU": 42.9,
+    "OA_det": 64.71
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.5982,
+    "mIoU": 47.53,
+    "OA_det": 71.76
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.6091,
+    "mIoU": 56.67,
+    "OA_det": 79.71
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.5869,
+    "mIoU": 53.42,
+    "OA_det": 79.08
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.5542,
+    "mIoU": 53.5,
+    "OA_det": 78.23
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.5535,
+    "mIoU": 49.89,
+    "OA_det": 73.99
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.5133,
+    "mIoU": 49.73,
+    "OA_det": 77.1
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.528,
+    "mIoU": 54.9,
+    "OA_det": 79.96
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.5027,
+    "mIoU": 57.21,
+    "OA_det": 80.43
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.5021,
+    "mIoU": 59.7,
+    "OA_det": 81.41
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.477,
+    "mIoU": 55.42,
+    "OA_det": 78.69
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.4721,
+    "mIoU": 56.79,
+    "OA_det": 80.26
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.4574,
+    "mIoU": 56.43,
+    "OA_det": 79.55
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.4579,
+    "mIoU": 58.15,
+    "OA_det": 81.04
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.45,
+    "mIoU": 57.82,
+    "OA_det": 80.55
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.4663,
+    "mIoU": 56.76,
+    "OA_det": 79.94
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.4459,
+    "mIoU": 58.88,
+    "OA_det": 80.92
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.4054,
+    "mIoU": 58.79,
+    "OA_det": 81.01
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.4132,
+    "mIoU": 61.1,
+    "OA_det": 82.29
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.414,
+    "mIoU": 60.82,
+    "OA_det": 82.22
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.4185,
+    "mIoU": 60.38,
+    "OA_det": 82.2
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.4366,
+    "mIoU": 60.55,
+    "OA_det": 82.11
+  }
+]
